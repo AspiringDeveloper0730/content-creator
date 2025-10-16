@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import type { CalendarDay as CalendarDayType, Post } from '../types';
+import type { CalendarDay as CalendarDayType } from '../types';
 import PostCard from './PostCard';
 import PostModal from './PostModal';
 

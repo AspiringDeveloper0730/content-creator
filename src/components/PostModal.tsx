@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
-import type { Post, Platform } from '../types';
+import type { Post } from '../types';
 import { formatDate } from '../utils/calendar';
-import { addPost, deletePost } from '../utils/localStorage';
+import { deletePost } from '../utils/localStorage';
 import PostCard from './PostCard';
 import PostForm from './PostForm';
 
@@ -26,7 +26,7 @@ const PostModal: React.FC<PostModalProps> = ({ date, posts, onClose }) => {
     onClose(); // Refresh the calendar
   };
 
-  const handleCopy = (content: string) => {
+  const handleCopy = (_content: string) => {
     setCopyFeedback('Copied!');
     setTimeout(() => setCopyFeedback(''), 2000);
   };
